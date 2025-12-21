@@ -29,7 +29,7 @@ You need to point pip to the NVIDIA package index to install `cuml` and `cupy`.
 
 ```bash
 pip install --extra-index-url https://pypi.nvidia.com cuml-cu12 cupy-cuda12x
-pip install mauve-cuml
+pip install mauve-gpu
 ```
 
 **Using Conda:**
