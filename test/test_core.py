@@ -2,7 +2,7 @@ import pytest
 import numpy as np
 import cupy as cp
 import logging
-from mauve_cuml import MauveScorer
+from mauve_gpu import MauveScorer
 
 
 def test_compute_identical_distributions():

@@ -6,7 +6,7 @@ import pandas as pd
 from sentence_transformers import SentenceTransformer
 
 # Import from the installed package instead of src
-from mauve_cuml import MauveScorer
+from mauve-gpu import MauveScorer
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')

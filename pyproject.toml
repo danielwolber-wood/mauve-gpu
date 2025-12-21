@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mauve-cuml"
+name = "mauve-gpu"
 version = "0.2.0"
 authors = [
   { name="Daniel Wood", email="daniel@wolber-wood.com" },
@@ -27,8 +27,8 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/danielwolber-wood/mauve-cuml"
-"Bug Tracker" = "https://github.com/danielwolber-wood/mauve-cuml/issues"
+"Homepage" = "https://github.com/danielwolber-wood/mauve-gpu"
+"Bug Tracker" = "https://github.com/danielwolber-wood/mauve-gpu/issues"
 
 [project.optional-dependencies]
 dev = [
