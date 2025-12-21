@@ -21,8 +21,9 @@ classifiers = [
 ]
 dependencies = [
     "numpy<2.3"
-    # Note: RAPIDS libraries like cupy and cuml are best installed via conda.
-    # It's good practice to mention this in your README instead of here.
+    # Note: RAPIDS libraries like cupy and cuml are best installed via conda or from the NVIDIA PyPI index.
+    # Because they require a specific index, they are omitted here to avoid installation errors for users
+    # without the index configured. Please see README.md for installation instructions.
 ]
 
 [project.urls]
@@ -32,4 +33,8 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest"
+]
+examples = [
+    "pandas",
+    "sentence-transformers"
 ]
