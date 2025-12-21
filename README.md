@@ -32,22 +32,20 @@ pip install --extra-index-url https://pypi.nvidia.com cuml-cu12 cupy-cuda12x
 pip install mauve-cuml
 ```
 
-*Note: Adjust `cu12` and `cuda12x` based on your CUDA version (e.g., `cu11` for CUDA 11).*
-
 **Using Conda:**
 
 ```bash
 conda create -n mauve-env -c rapidsai -c conda-forge -c nvidia \
     cuml=23.10 python=3.10 cupy
 conda activate mauve-env
-pip install mauve-cuml
+pip install mauve-gpu
 ```
 
 ### Installing from Source
 
 ```bash
-git clone https://github.com/danielwolber-wood/mauve-cuml.git
-cd mauve-cuml
+git clone https://github.com/danielwolber-wood/mauve-gpu.git
+cd mauve-gpu
 pip install --extra-index-url https://pypi.nvidia.com -e .
 ```
 
@@ -57,7 +55,7 @@ Here is a simple example of how to use `MauveScorer`.
 
 ```python
 import numpy as np
-from mauve_cuml import MauveScorer
+from mauve_gpu import MauveScorer
 
 # Generate dummy embeddings (replace with your actual embeddings)
 # P: Reference distribution (e.g., human text embeddings)
