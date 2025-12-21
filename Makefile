@@ -17,7 +17,7 @@ test:
 release: test
 	@echo "Bumping $(BUMP) version"
 	uv version --bump $(BUMP)
-	@version=$$(uv version --show); \
+	@version=$$(uv version | awk '{print $$2}'); \
 	git add pyproject.toml uv.lock; \
 	git commit -m "Bump version to $$version"; \
 	git tag -a v$$version -m "Release v$$version"; \
@@ -26,7 +26,7 @@ release: test
 	echo "Released v$$version"
 
 retry:
-	@version=$$(uv version --show); \
+    @version=$$(uv version | awk '{print $$2}');
 	echo "Retrying v$$version"
 	git push --delete origin v$$version || true
 	git tag -d v$$version || true
