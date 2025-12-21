@@ -57,7 +57,6 @@ Here is a simple example of how to use `MauveScorer`.
 import numpy as np
 from mauve_gpu import MauveScorer
 
-# Generate dummy embeddings (replace with your actual embeddings)
 # P: Reference distribution (e.g., human text embeddings)
 # Q: Generated distribution (e.g., model text embeddings)
 p_features = np.random.rand(1000, 768).astype(np.float32)
