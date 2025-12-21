@@ -1,4 +1,4 @@
-# Mauve-cuML
+# mauve-gpu
 
 A GPU-accelerated implementation of the MAUVE score for comparing distributions, leveraging RAPIDS.ai cuML.
 
