@@ -132,8 +132,8 @@ def test_kmeans_clusters_near_sample_size():
 def test_divergence_curve_points():
     """Test that changing divergence_curve_points works."""
     scorer = MauveScorer(divergence_curve_points=10, verbose=False)
-    p_features = np.random.rand(100, 32).astype(np.float32)
-    q_features = np.random.rand(100, 32).astype(np.float32)
+    p_features = np.random.rand(500, 100).astype(np.float32)
+    q_features = np.random.rand(500, 100).astype(np.float32)
     score = scorer.compute(p_features, q_features)
     assert 0.0 <= score <= 1.0
 
@@ -141,8 +141,8 @@ def test_divergence_curve_points():
 def test_single_kmeans_run():
     """Test that num_kmeans_runs=1 works."""
     scorer = MauveScorer(num_kmeans_runs=1, verbose=False)
-    p_features = np.random.rand(100, 32).astype(np.float32)
-    q_features = np.random.rand(100, 32).astype(np.float32)
+    p_features = np.random.rand(500, 100).astype(np.float32)
+    q_features = np.random.rand(500, 100).astype(np.float32)
     score = scorer.compute(p_features, q_features)
     assert 0.0 <= score <= 1.0
 
