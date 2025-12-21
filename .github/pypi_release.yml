@@ -16,7 +16,7 @@ jobs:
 
     environment:
       name: pypi
-      url: https://pypi.org/p/mauve_cuml
+      url: https://pypi.org/p/mauve-gpu
 
     steps:
       - name: Checkout source
