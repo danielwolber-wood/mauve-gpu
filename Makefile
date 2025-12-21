@@ -26,10 +26,10 @@ release: test
 	echo "Released v$$version"
 
 retry:
-    @version=$$(uv version | awk '{print $$2}');
-	echo "Retrying v$$version"
-	git push --delete origin v$$version || true
-	git tag -d v$$version || true
-	git tag -a v$$version -m "Release v$$version"
-	git push origin v$$version
+    @version=$$(uv version | awk '{print $$2}'); \
+	echo "Retrying v$$version" \
+	git push --delete origin v$$version || true \
+	git tag -d v$$version || true \
+	git tag -a v$$version -m "Release v$$version" \
+	git push origin v$$version \
 	@echo "Retried v$$version"
