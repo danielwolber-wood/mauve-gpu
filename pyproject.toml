@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mauve-gpu"
-version = "0.3.7"
+version = "0.3.8"
 authors = [
   { name="Daniel Wood", email="daniel@wolber-wood.com" },
 ]
