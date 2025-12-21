@@ -1,12 +1,9 @@
-import os
 import logging
 from pathlib import Path
 
 import pandas as pd
 
 from sentence_transformers import SentenceTransformer
-from huggingface_hub import login
-from dotenv import load_dotenv
 
 # Import from the installed package instead of src
 from mauve_cuml import MauveScorer
@@ -15,19 +12,13 @@ from mauve_cuml import MauveScorer
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
 
-load_dotenv()
-
-# The embedding model I'm using is a gated model so login is needed
-logger.info("Logging into Hugging Face...")
-login(os.getenv('HF_TOKEN'))
-
 # Determine project root to locate data regardless of where script is run
 project_root = Path(__file__).resolve().parent.parent
 data_dir = project_root / "examples" / "data"
 
 # 1. Loading + Embedding datasets
 logger.info("Loading embedding model...")
-embedding_model = SentenceTransformer("google/embeddinggemma-300m")
+embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
 
 logger.info("Loading and embedding AAPL data...")
 aapl_path = data_dir / "bsky_aapl.csv"
